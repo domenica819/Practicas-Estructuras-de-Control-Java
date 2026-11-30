@@ -1,3 +1,6 @@
+/**
+ * @author Domenica Judyth Tuarez Aguilar 
+ */
 import java.util.Scanner;
 
 public class Ejercicio3 {
